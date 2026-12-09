@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>Harbor Lights Pinball</title>
+<style>
+  html, body {
+    margin: 0; padding: 0; height: 100%; background: #04101f;
+    overflow: hidden; touch-action: none;
+    font-family: "Trebuchet MS", Verdana, system-ui, sans-serif;
+    -webkit-user-select: none; user-select: none;
+  }
+  #wrap {
+    position: fixed; inset: 0; display: flex;
+    align-items: center; justify-content: center;
+    background: radial-gradient(1200px 800px at 50% 30%, #0a2547 0%, #04101f 70%);
+  }
+  canvas {
+    display: block; max-width: 100vw; max-height: 100vh;
+    width: auto; height: auto; touch-action: none;
+    box-shadow: 0 0 60px rgba(30, 120, 220, 0.35), 0 0 140px rgba(255, 190, 80, 0.10);
+    border-radius: 6px;
+  }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="720" aria-label="Harbor Lights Pinball table"></canvas>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
